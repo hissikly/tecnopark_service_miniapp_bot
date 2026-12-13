@@ -17,6 +17,26 @@
 
 ---
 
+## Презентация и MVP
+
+[Посмотреть полную презентацию (PDF)](docs/presentation/tecnopark-presentation.pdf)
+
+### Экраны прототипа
+
+Корзина, выбор сервисного тарифа и способы связи с поддержкой:
+
+![Экраны MVP: корзина, тарифы и сервисная поддержка](docs/presentation/slides/mvp-prototype.png)
+
+### Гипотезы MVP
+
+![Гипотезы MVP: проблема, ценность для клиента и удержание](docs/presentation/slides/mvp-hypotheses.png)
+
+### Сервисные тарифы
+
+![Тарифы Гарантия+ и Постгарантия+](docs/presentation/slides/tariffs.png)
+
+---
+
 ## Стек технологий 🛠
 
 * **Фреймворк:** React 18 + Vite
